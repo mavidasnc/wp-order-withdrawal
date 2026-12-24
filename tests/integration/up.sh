@@ -14,13 +14,14 @@ wp core is-installed 2>/dev/null || wp core install --url=http://localhost:8897 
 if [ -n "${WP_VERSION:-}" ]; then wp core update --version="$WP_VERSION" --force; fi
 wp language core install it_IT --activate || true
 wp option update timezone_string Europe/Rome
-# Prima di WooCommerce: il primo comando dopo la sua attivazione può finire in silenzio senza fare nulla.
 wp theme install "${THEME:-blocksy}" --force --activate
 wp plugin is-installed woocommerce || wp plugin install woocommerce --version="$WC_VERSION"
 wp plugin activate woocommerce
+# Il rinvio alla guida iniziale di WooCommerce chiude in silenzio il primo comando che passa dal pannello.
+wp transient delete _wc_activation_redirect || true
 wp language plugin install woocommerce it_IT || true
 wp db query "CREATE TABLE IF NOT EXISTS wp_mvow_test_mail (id INT AUTO_INCREMENT PRIMARY KEY, data LONGTEXT)"
 wp plugin activate wp-order-withdrawal
 wp rewrite structure '/%postname%/' --hard
-[ "$(wp option get template)" = "${THEME:-blocksy}" ] || { echo "Tema di prova non attivo" >&2; exit 1; }
+[ "$(wp option get template)" = "${THEME:-blocksy}" ] && wp plugin is-active wp-order-withdrawal || { echo "Tema o plugin non attivi" >&2; exit 1; }
 wp core version; wp plugin list --fields=name,version,status
