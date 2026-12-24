@@ -4,7 +4,7 @@
  * Plugin URI:        https://github.com/mavidasnc/wp-order-withdrawal
  * Update URI:        https://github.com/mavidasnc/wp-order-withdrawal
  * Description:       Order withdrawal for WooCommerce, for registered customers and guests.
- * Version:           0.1.2
+ * Version:           0.1.3
  * Requires at least: 7.1
  * Requires PHP:      8.3
  * Requires Plugins:  woocommerce
