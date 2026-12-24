@@ -16,8 +16,7 @@ wp language core install it_IT --activate || true
 wp option update timezone_string Europe/Rome
 wp plugin is-installed woocommerce || wp plugin install woocommerce --version="$WC_VERSION"
 wp plugin activate woocommerce
-wp theme is-installed blocksy || wp theme install blocksy
-wp theme activate "${THEME:-blocksy}"
+wp theme install "${THEME:-blocksy}" --force --activate
 wp language plugin install woocommerce it_IT || true
 wp db query "CREATE TABLE IF NOT EXISTS wp_mvow_test_mail (id INT AUTO_INCREMENT PRIMARY KEY, data LONGTEXT)"
 wp plugin activate wp-order-withdrawal

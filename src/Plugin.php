@@ -51,6 +51,9 @@ final class Plugin {
 
 		require_once WC()->plugin_path() . '/includes/admin/wc-admin-functions.php';
 
+		// All'attivazione WordPress non conosce ancora le traduzioni del plugin: servono per il titolo della pagina.
+		load_plugin_textdomain( 'wp-order-withdrawal', false, dirname( plugin_basename( MVOW_FILE ) ) . '/languages' );
+
 		wc_create_page(
 			'recesso',
 			'woocommerce_mvow_withdrawal_page_id',

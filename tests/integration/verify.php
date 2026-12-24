@@ -178,6 +178,7 @@ $gloves  = product( 'Guanti <b>neri</b>' );
 $account = (string) wp_parse_url( wc_get_page_permalink( 'myaccount' ), PHP_URL_PATH );
 $guest   = (string) wp_parse_url( get_permalink( wc_get_page_id( 'mvow_withdrawal' ) ), PHP_URL_PATH );
 $form    = static fn( WC_Order $order ): string => $account . 'recesso/' . $order->get_id() . '/';
+check( 'Recesso dal contratto' === get_the_title( wc_get_page_id( 'mvow_withdrawal' ) ), 'titolo italiano della pagina ospiti' );
 mails();
 reset_limits();
 $GLOBALS['wpdb']->query( "UPDATE {$GLOBALS['wpdb']->posts} SET post_date_gmt = '2020-01-01 00:00:00' WHERE post_type = 'mvow_withdrawal'" );
