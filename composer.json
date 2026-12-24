@@ -1,0 +1,35 @@
+{
+    "name": "mavida/wp-order-withdrawal",
+    "description": "Recesso online dagli ordini WooCommerce, completo o parziale.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [{ "name": "Mavida snc", "homepage": "https://www.mavida.com" }],
+    "require": {
+        "php": ">=8.3",
+        "yahnis-elsts/plugin-update-checker": "~5.7.0"
+    },
+    "require-dev": {
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+        "php-stubs/woocommerce-stubs": "^11.0",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^12.5",
+        "szepeviktor/phpstan-wordpress": "^2.0",
+        "wp-coding-standards/wpcs": "^3.1"
+    },
+    "autoload": {
+        "psr-4": { "Mavida\\OrderWithdrawal\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Mavida\\OrderWithdrawal\\Tests\\": "tests/" }
+    },
+    "config": {
+        "allow-plugins": { "dealerdirect/phpcodesniffer-composer-installer": true },
+        "platform": { "php": "8.3.0" },
+        "sort-packages": true
+    },
+    "scripts": {
+        "lint": "phpcs",
+        "analyze": "phpstan analyse --memory-limit=1G",
+        "test": "phpunit"
+    }
+}

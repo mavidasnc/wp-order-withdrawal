@@ -1,0 +1,11 @@
+{
+  "name": "wp-order-withdrawal",
+  "private": true,
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "sass assets/scss/withdrawal.scss:assets/css/withdrawal.css --style=compressed --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.80.0"
+  }
+}

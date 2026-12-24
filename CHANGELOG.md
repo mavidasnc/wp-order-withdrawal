@@ -1,0 +1,19 @@
+# Changelog
+
+Tutte le modifiche rilevanti del plugin. Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), versioni [SemVer](https://semver.org/lang/it/).
+Le note di ogni versione diventano il testo della release su GitHub e di "Visualizza i dettagli" in WordPress.
+
+## [0.1.0] - 2026-12-24
+
+Prima versione di prova, per siti di staging.
+
+### Added
+- Recesso dall'area account: pulsante "Recedere dal contratto qui" nell'elenco e nel dettaglio dell'ordine, voce di menu, form precompilato, recesso completo o parziale con scelta di articoli e quantità.
+- Pagina pubblica per gli ospiti, con form da compilare a mano.
+- Riepilogo e "Conferma recesso" prima dell'invio (opzione, attiva di default).
+- Ricevuta al cliente con contenuto, data e ora; avviso al negozio; email di conferma e di rifiuto.
+- Pannello "Recessi" sotto WooCommerce: elenco, filtri, ricerca, conferma, rifiuto con motivo, reinvio della ricevuta. Riquadro nella pagina dell'ordine.
+- Impostazioni: pagina per gli ospiti, doppio passaggio, giorni, richieste tardive, stato dell'ordine dopo la richiesta.
+- Esportazione e cancellazione dei dati personali con gli strumenti di WordPress.
+- Traduzione italiana (.po e .mo).
+- Aggiornamenti automatici dalle release di GitHub.

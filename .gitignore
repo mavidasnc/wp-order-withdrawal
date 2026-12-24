@@ -1,0 +1,15 @@
+/vendor/
+/node_modules/
+/assets/css/
+/languages/*.mo
+/build/
+/.test/
+/.phpunit.cache/
+.phpcs-cache
+.env*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+/.*.log

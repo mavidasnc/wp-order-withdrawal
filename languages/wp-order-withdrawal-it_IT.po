@@ -1,0 +1,690 @@
+# Traduzione italiana di WP Order Withdrawal.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Italiano\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Mavida\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-24T17:00:00+00:00\n"
+"POT-Creation-Date: 2026-12-24T16:51:59+00:00\n"
+"Project-Id-Version: WP Order Withdrawal 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-order-withdrawal\n"
+"X-Domain: wp-order-withdrawal\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: wp-order-withdrawal.php:3
+msgid "WP Order Withdrawal"
+msgstr "WP Order Withdrawal"
+
+#. Plugin URI of the plugin
+#: wp-order-withdrawal.php:4
+msgid "https://github.com/mavidasnc/wp-order-withdrawal"
+msgstr "https://github.com/mavidasnc/wp-order-withdrawal"
+
+#. Description of the plugin
+#: wp-order-withdrawal.php:6
+msgid "Order withdrawal for WooCommerce, for registered customers and guests."
+msgstr "Recesso dagli ordini WooCommerce, completo o parziale, per clienti registrati e ospiti."
+
+#. Author of the plugin
+#: wp-order-withdrawal.php:13
+msgid "Mavida"
+msgstr "Mavida"
+
+#. Author URI of the plugin
+#: wp-order-withdrawal.php:14
+msgid "https://www.mavida.com"
+msgstr "https://www.mavida.com"
+
+#: src/Account.php:52
+#: src/Plugin.php:57
+msgid "Withdraw from contract"
+msgstr "Recesso dal contratto"
+
+#: src/Account.php:64
+#: templates/done.php:45
+#: templates/emails/mvow-request-details.php:17
+#: templates/emails/plain/mvow-request-details.php:16
+#: templates/review.php:27
+msgid "Withdrawal"
+msgstr "Recesso"
+
+#: src/Account.php:84
+#: src/Form.php:180
+msgid "Withdraw from contract here"
+msgstr "Recedere dal contratto qui"
+
+#. translators: %s: order number
+#: src/Account.php:86
+#, php-format
+msgid "Withdraw from contract here: order %s"
+msgstr "Recedere dal contratto qui: ordine %s"
+
+#: src/Admin.php:74
+#: src/Admin.php:95
+#: src/Admin.php:128
+#: src/Privacy.php:46
+#: src/Privacy.php:60
+#: src/Privacy.php:104
+#: src/Settings.php:111
+#: src/Settings.php:131
+msgid "Withdrawals"
+msgstr "Recessi"
+
+#: src/Admin.php:97
+msgid "Refunds are made from the order page."
+msgstr "Il rimborso si fa dalla pagina dell'ordine."
+
+#: src/Admin.php:99
+#: src/Admin.php:280
+msgid "Manual (PDF)"
+msgstr "Manuale (PDF)"
+
+#: src/Admin.php:110
+msgid "Search by email or order number"
+msgstr "Cerca per email o numero d'ordine"
+
+#: src/Admin.php:145
+#: src/RequestsTable.php:144
+msgid "No withdrawal requests."
+msgstr "Nessuna richiesta di recesso."
+
+#: src/Admin.php:172
+msgid "You are not allowed to do this."
+msgstr "Non hai i permessi per questa azione."
+
+#: src/Admin.php:224
+msgid "order deleted"
+msgstr "ordine eliminato"
+
+#: src/Admin.php:234
+#: templates/done.php:46
+#: templates/emails/mvow-request-details.php:17
+#: templates/emails/plain/mvow-request-details.php:16
+#: templates/form.php:61
+#: templates/review.php:28
+msgid "Only some items"
+msgstr "Solo alcuni articoli"
+
+#: src/Admin.php:234
+#: templates/emails/mvow-request-details.php:17
+#: templates/emails/plain/mvow-request-details.php:16
+msgid "Whole order"
+msgstr "Tutto l'ordine"
+
+#: src/Admin.php:246
+msgid "After the deadline"
+msgstr "Fuori termine"
+
+#: src/Admin.php:249
+msgid "To be verified"
+msgstr "Da verificare"
+
+#: src/Admin.php:252
+msgid "Receipt not sent"
+msgstr "Ricevuta non inviata"
+
+#: src/Admin.php:266
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: src/Admin.php:302
+msgid "Request confirmed."
+msgstr "Richiesta confermata."
+
+#: src/Admin.php:303
+msgid "Request rejected."
+msgstr "Richiesta rifiutata."
+
+#: src/Admin.php:304
+msgid "Receipt sent."
+msgstr "Ricevuta inviata."
+
+#: src/Admin.php:305
+msgid "Request deleted."
+msgstr "Richiesta eliminata."
+
+#: src/Admin.php:306
+msgid "Write the reason for the rejection."
+msgstr "Scrivi il motivo del rifiuto."
+
+#: src/Admin.php:307
+msgid "Tick the box to confirm the deletion."
+msgstr "Spunta la casella per confermare l'eliminazione."
+
+#: src/Admin.php:308
+msgid "The action could not be completed."
+msgstr "Non è stato possibile completare l'azione."
+
+#: src/Admin.php:322
+msgid "Back to the list"
+msgstr "Torna all'elenco"
+
+#: src/Admin.php:326
+msgid "Request not found."
+msgstr "Richiesta non trovata."
+
+#: src/Admin.php:338
+#: src/Privacy.php:83
+#: templates/emails/mvow-request-details.php:13
+#: templates/emails/plain/mvow-request-details.php:12
+msgid "Date and time"
+msgstr "Data e ora"
+
+#: src/Admin.php:339
+#: src/Privacy.php:84
+#: src/RequestsTable.php:55
+msgid "Status"
+msgstr "Stato"
+
+#: src/Admin.php:340
+#: templates/done.php:41
+#: templates/emails/mvow-request-details.php:14
+#: templates/emails/plain/mvow-request-details.php:13
+#: templates/review.php:21
+msgid "Name"
+msgstr "Nome"
+
+#: src/Admin.php:341
+#: src/Privacy.php:87
+#: templates/emails/mvow-request-details.php:15
+#: templates/emails/plain/mvow-request-details.php:14
+#: templates/form.php:23
+#: templates/review.php:23
+msgid "Email"
+msgstr "Email"
+
+#: src/Admin.php:342
+msgid "Account"
+msgstr "Account"
+
+#: src/Admin.php:342
+msgid "Guest"
+msgstr "Ospite"
+
+#: src/Admin.php:343
+#: src/Privacy.php:88
+#: templates/done.php:43
+#: templates/emails/mvow-request-details.php:16
+#: templates/emails/plain/mvow-request-details.php:15
+#: templates/form.php:29
+#: templates/review.php:25
+msgid "Order number"
+msgstr "Numero dell'ordine"
+
+#: src/Admin.php:344
+msgid "Linked order"
+msgstr "Ordine collegato"
+
+#: src/Admin.php:344
+msgid "None"
+msgstr "Nessuno"
+
+#: src/Admin.php:345
+#: src/RequestsTable.php:54
+msgid "Type"
+msgstr "Tipo"
+
+#: src/Admin.php:346
+#: src/Privacy.php:89
+#: templates/done.php:48
+#: templates/done.php:53
+#: templates/review.php:30
+#: templates/review.php:35
+msgid "Items"
+msgstr "Articoli"
+
+#: src/Admin.php:347
+#: src/Privacy.php:90
+#: templates/emails/mvow-request-details.php:27
+#: templates/emails/plain/mvow-request-details.php:23
+msgid "Items and quantities"
+msgstr "Articoli e quantità"
+
+#: src/Admin.php:348
+#: src/Privacy.php:91
+msgid "Rejection reason"
+msgstr "Motivo del rifiuto"
+
+#: src/Admin.php:349
+#: src/RequestsTable.php:56
+msgid "Warnings"
+msgstr "Avvisi"
+
+#: src/Admin.php:363
+msgid "Confirm"
+msgstr "Conferma"
+
+#: src/Admin.php:367
+msgid "Reason for the rejection (sent to the customer)"
+msgstr "Motivo del rifiuto (viene inviato al cliente)"
+
+#: src/Admin.php:369
+msgid "Reject"
+msgstr "Rifiuta"
+
+#: src/Admin.php:375
+msgid "Resend receipt"
+msgstr "Reinvia ricevuta"
+
+#: src/Admin.php:381
+msgid "I want to delete this request permanently."
+msgstr "Voglio eliminare definitivamente questa richiesta."
+
+#: src/Admin.php:382
+msgid "Delete"
+msgstr "Elimina"
+
+#: src/Emails/AbstractEmail.php:129
+msgid "Sample product"
+msgstr "Prodotto di esempio"
+
+#: src/Emails/AbstractEmail.php:136
+msgid "Sample reason."
+msgstr "Motivo di esempio."
+
+#: src/Emails/Confirmed.php:25
+msgid "Withdrawal taken in charge"
+msgstr "Recesso preso in carico"
+
+#: src/Emails/Confirmed.php:26
+msgid "Sent to the customer when the shop confirms the statement."
+msgstr "Inviata al cliente quando il negozio conferma la dichiarazione."
+
+#: src/Emails/Confirmed.php:36
+#: src/Emails/Rejected.php:36
+msgid "Update on your withdrawal"
+msgstr "Aggiornamento sul tuo recesso"
+
+#: src/Emails/NewRequest.php:26
+#: src/Emails/NewRequest.php:38
+msgid "New withdrawal statement"
+msgstr "Nuova dichiarazione di recesso"
+
+#: src/Emails/NewRequest.php:27
+msgid "Sent to the shop when a withdrawal statement is received."
+msgstr "Inviata al negozio quando arriva una dichiarazione di recesso."
+
+#: src/Emails/NewRequest.php:62
+msgid "Recipient(s)"
+msgstr "Destinatari"
+
+#: src/Emails/NewRequest.php:64
+msgid "Comma separated. Defaults to the administrator email."
+msgstr "Separati da virgola. Se vuoto, si usa l'email dell'amministratore."
+
+#: src/Emails/Receipt.php:25
+msgid "Withdrawal receipt"
+msgstr "Ricevuta di recesso"
+
+#: src/Emails/Receipt.php:26
+msgid "Sent to the customer as soon as the withdrawal statement is received. It cannot be disabled."
+msgstr "Inviata al cliente appena arriva la dichiarazione di recesso. Non si può disattivare."
+
+#: src/Emails/Receipt.php:36
+msgid "We have received your withdrawal statement"
+msgstr "Abbiamo ricevuto la tua dichiarazione di recesso"
+
+#: src/Emails/Rejected.php:25
+msgid "Withdrawal rejected"
+msgstr "Recesso rifiutato"
+
+#: src/Emails/Rejected.php:26
+msgid "Sent to the customer when the shop rejects the statement."
+msgstr "Inviata al cliente quando il negozio rifiuta la dichiarazione."
+
+#: src/Form.php:125
+msgid "To withdraw from a contract, choose an order from your order list."
+msgstr "Per recedere dal contratto scegli un ordine dal tuo elenco ordini."
+
+#: src/Form.php:210
+msgid "The page has expired. Check the data and send the form again."
+msgstr "La pagina è scaduta. Controlla i dati e invia di nuovo il modulo."
+
+#. translators: %s: shop email address
+#: src/Form.php:303
+#, php-format
+msgid "Your request has NOT been sent: a field reserved for spam control was filled in. Leave it empty or write to %s."
+msgstr "La richiesta NON è stata inviata: è stato compilato un campo riservato al controllo antispam. Lascialo vuoto o scrivi a %s."
+
+#. translators: %d: request ID
+#: src/Form.php:371
+#, php-format
+msgid "Withdrawal request #%d received."
+msgstr "Ricevuta la richiesta di recesso n. %d."
+
+#: src/Form.php:374
+msgid "Status changed after a withdrawal request."
+msgstr "Stato cambiato dopo una richiesta di recesso."
+
+#: src/Form.php:437
+msgid "Enter your first name."
+msgstr "Inserisci il nome."
+
+#: src/Form.php:440
+msgid "Enter your last name."
+msgstr "Inserisci il cognome."
+
+#: src/Form.php:443
+msgid "Enter a valid email address."
+msgstr "Inserisci un indirizzo email valido."
+
+#: src/Form.php:448
+msgid "The two email addresses do not match."
+msgstr "I due indirizzi email non coincidono."
+
+#: src/Form.php:451
+msgid "Enter the order number."
+msgstr "Inserisci il numero dell'ordine."
+
+#: src/Form.php:454
+msgid "List the items and quantities."
+msgstr "Indica gli articoli e le quantità."
+
+#. translators: %d: maximum number of characters
+#: src/Form.php:458
+#, php-format
+msgid "The list of items can be at most %d characters long."
+msgstr "L'elenco degli articoli può avere al massimo %d caratteri."
+
+#: src/Form.php:464
+msgid "Links are not allowed: please remove them."
+msgstr "I link non sono ammessi: toglili dal testo."
+
+#: src/Form.php:530
+msgid "This order is not available."
+msgstr "Questo ordine non è disponibile."
+
+#. translators: %s: shop email address
+#: src/Form.php:543
+#, php-format
+msgid "The time limit set by the shop has passed. If you think you are still entitled, use the form or write to %s."
+msgstr "Il termine indicato dal negozio è passato. Se pensi di averne ancora diritto, usa il modulo o scrivi a %s."
+
+#. translators: %s: shop email address
+#: src/Form.php:549
+#, php-format
+msgid "This order is not open to withdrawal from your account. If you need help, write to %s."
+msgstr "Per questo ordine non è possibile il recesso dal tuo account. Se ti serve aiuto, scrivi a %s."
+
+#: src/Form.php:581
+msgid "Go to your orders"
+msgstr "Vai ai tuoi ordini"
+
+#: src/Form.php:584
+msgid "Open the withdrawal form"
+msgstr "Apri il modulo di recesso"
+
+#: src/Privacy.php:85
+#: templates/form.php:21
+msgid "First name"
+msgstr "Nome"
+
+#: src/Privacy.php:86
+#: templates/form.php:22
+msgid "Last name"
+msgstr "Cognome"
+
+#. translators: %d: numero della richiesta
+#: src/Privacy.php:135
+#, php-format
+msgid "Withdrawal %d has been retained."
+msgstr "Il recesso %d è stato conservato."
+
+#: src/Privacy.php:170
+msgid "When you send a withdrawal statement we store your name, email address, order number, the items concerned, the date and time and our answer, to handle the request and to meet legal obligations. IP address and browser details are not stored."
+msgstr "Quando invii una dichiarazione di recesso conserviamo nome, email, numero dell'ordine, articoli interessati, data e ora e la nostra risposta, per gestire la richiesta e rispettare gli obblighi di legge. Indirizzo IP e dati del browser non vengono conservati."
+
+#: src/Request.php:75
+msgid "Withdrawal requests"
+msgstr "Richieste di recesso"
+
+#: src/Request.php:113
+msgid "Received"
+msgstr "Ricevuta"
+
+#: src/Request.php:114
+msgid "Confirmed"
+msgstr "Confermata"
+
+#: src/Request.php:115
+msgid "Rejected"
+msgstr "Rifiutata"
+
+#: src/Request.php:129
+msgid "The available quantities have changed. Please check and confirm again."
+msgstr "Le quantità disponibili sono cambiate. Controlla e conferma di nuovo."
+
+#: src/Request.php:139
+msgid "Choose at least one item."
+msgstr "Scegli almeno un articolo."
+
+#: src/Request.php:516
+msgid "The request could not be sent. Please reload the page and try again."
+msgstr "Non è stato possibile inviare la richiesta. Ricarica la pagina e riprova."
+
+#: src/Request.php:536
+msgid "This order is no longer open to withdrawal from your account."
+msgstr "Per questo ordine non è più possibile il recesso dal tuo account."
+
+#: src/Request.php:558
+msgid "Withdrawal request"
+msgstr "Richiesta di recesso"
+
+#. translators: %s: shop email address
+#: src/Request.php:684
+#, php-format
+msgid "Your request has NOT been sent. Please try again shortly or write to %s."
+msgstr "La richiesta NON è stata inviata. Riprova tra poco o scrivi a %s."
+
+#: src/RequestsTable.php:51
+msgid "Date"
+msgstr "Data"
+
+#: src/RequestsTable.php:52
+msgid "Customer"
+msgstr "Cliente"
+
+#: src/RequestsTable.php:53
+msgid "Order"
+msgstr "Ordine"
+
+#: src/RequestsTable.php:123
+msgid "All"
+msgstr "Tutte"
+
+#: src/Settings.php:136
+msgid "Page for guests"
+msgstr "Pagina per gli ospiti"
+
+#: src/Settings.php:137
+msgid "Public page containing the [mvow_withdrawal_form] shortcode."
+msgstr "Pagina pubblica con lo shortcode [mvow_withdrawal_form]."
+
+#: src/Settings.php:144
+msgid "Two-step confirmation"
+msgstr "Doppio passaggio"
+
+#: src/Settings.php:145
+msgid "Show a summary to be confirmed before sending. Warning if you turn it off: the law describes filling in and confirming as two separate moments."
+msgstr "Mostra un riepilogo da confermare prima dell'invio. Attenzione se lo spegni: la legge descrive la compilazione e la conferma come due momenti distinti."
+
+#: src/Settings.php:151
+msgid "Days to withdraw"
+msgstr "Giorni per il recesso"
+
+#: src/Settings.php:152
+msgid "Counted from order completion, minimum 14. If your shop marks orders Completed when they are shipped, add a margin."
+msgstr "Contati da quando l'ordine è Completato, minimo 14. Se il negozio imposta Completato alla spedizione, aggiungi un margine."
+
+#: src/Settings.php:162
+msgid "Late requests"
+msgstr "Richieste tardive"
+
+#: src/Settings.php:163
+msgid "Accept requests sent after the deadline. The manual form always accepts them and flags them."
+msgstr "Accetta le richieste inviate oltre il termine. Il modulo a mano le accetta sempre e le segnala."
+
+#: src/Settings.php:169
+msgid "Order status after a request"
+msgstr "Stato dell'ordine dopo la richiesta"
+
+#: src/Settings.php:170
+msgid "Applied only to requests from logged in customers."
+msgstr "Vale solo per le richieste dei clienti che hanno fatto l'accesso."
+
+#: src/Settings.php:172
+msgid "Do not change"
+msgstr "Non modificare"
+
+#: src/Settings.php:240
+msgid "The withdrawal page for guests is not published."
+msgstr "La pagina di recesso per gli ospiti non è pubblicata."
+
+#: src/Settings.php:242
+msgid "Edit page"
+msgstr "Modifica la pagina"
+
+#: src/Settings.php:249
+msgid "The WooCommerce native withdrawal feature is enabled too: customers may see two withdrawal procedures."
+msgstr "È attiva anche la funzione di recesso nativa di WooCommerce: i clienti possono vedere due procedure di recesso."
+
+#: templates/done.php:20
+#, php-format
+msgid "This statement was already sent on %s."
+msgstr "Questa dichiarazione risulta già inviata il %s."
+
+#: templates/done.php:22
+#, php-format
+msgid "We received your withdrawal statement on %s."
+msgstr "Abbiamo ricevuto la tua dichiarazione di recesso il %s."
+
+#. translators: %s: email address
+#: templates/done.php:33
+#, php-format
+msgid "We sent a receipt to %s."
+msgstr "Ti abbiamo inviato una ricevuta a %s."
+
+#: templates/done.php:37
+msgid "Your statement is registered, but we could not send the receipt. Print or save this page."
+msgstr "La dichiarazione è registrata, ma non siamo riusciti a inviare la ricevuta. Stampa o salva questa pagina."
+
+#: templates/done.php:46
+#: templates/form.php:60
+#: templates/review.php:28
+msgid "The whole order"
+msgstr "Tutto l'ordine"
+
+#: templates/emails/mvow-confirmed.php:20
+#: templates/emails/plain/mvow-confirmed.php:19
+msgid "We have checked your withdrawal statement."
+msgstr "Abbiamo verificato la tua dichiarazione di recesso."
+
+#: templates/emails/mvow-new-request.php:20
+#: templates/emails/plain/mvow-new-request.php:19
+msgid "A new withdrawal statement has been received."
+msgstr "È arrivata una nuova dichiarazione di recesso."
+
+#: templates/emails/mvow-new-request.php:22
+#: templates/emails/plain/mvow-new-request.php:21
+msgid "Sent after the deadline."
+msgstr "Inviata fuori termine."
+
+#: templates/emails/mvow-new-request.php:25
+#: templates/emails/plain/mvow-new-request.php:24
+msgid "To be verified: no order matches the number and email."
+msgstr "Da verificare: nessun ordine corrisponde al numero e all'email."
+
+#: templates/emails/mvow-new-request.php:28
+msgid "Write to the customer"
+msgstr "Scrivi al cliente"
+
+#: templates/emails/mvow-new-request.php:29
+#: templates/emails/plain/mvow-new-request.php:27
+msgid "View the request"
+msgstr "Apri la richiesta"
+
+#: templates/emails/mvow-receipt.php:20
+#: templates/emails/plain/mvow-receipt.php:19
+msgid "Your withdrawal statement has been sent to us. It does not depend on our approval."
+msgstr "La tua dichiarazione di recesso è stata trasmessa. Non dipende da una nostra approvazione."
+
+#: templates/emails/mvow-receipt.php:21
+#: templates/emails/plain/mvow-receipt.php:20
+msgid "We will contact you about returning the items and the refund."
+msgstr "Ti contatteremo per la restituzione degli articoli e il rimborso."
+
+#: templates/emails/mvow-rejected.php:20
+#: templates/emails/plain/mvow-rejected.php:19
+msgid "Your withdrawal statement has been rejected for the following reason:"
+msgstr "La tua dichiarazione di recesso non è stata accolta per questo motivo:"
+
+#. translators: %s: indirizzo email del negozio
+#: templates/emails/mvow-rejected.php:25
+#: templates/emails/plain/mvow-rejected.php:22
+#, php-format
+msgid "For any question write to %s."
+msgstr "Per qualsiasi domanda scrivi a %s."
+
+#: templates/form.php:27
+msgid "Repeat email"
+msgstr "Ripeti email"
+
+#. translators: 1: order number, 2: order date
+#: templates/form.php:38
+#, php-format
+msgid "Withdraw from order no. %1$s of %2$s"
+msgstr "Recesso dall'ordine n. %1$s del %2$s"
+
+#: templates/form.php:46
+msgid "Leave this field empty"
+msgstr "Lascia vuoto questo campo"
+
+#: templates/form.php:59
+msgid "What are you withdrawing from?"
+msgstr "Da cosa vuoi recedere?"
+
+#: templates/form.php:66
+msgid "Items (only for a partial withdrawal)"
+msgstr "Articoli (solo per il recesso parziale)"
+
+#. translators: 1: product name, 2: maximum quantity
+#: templates/form.php:77
+#, php-format
+msgid "Quantity to return of %1$s (maximum %2$d)"
+msgstr "Quantità da restituire di %1$s (massimo %2$d)"
+
+#. translators: %d: maximum quantity
+#: templates/form.php:84
+#, php-format
+msgid "maximum %d"
+msgstr "massimo %d"
+
+#: templates/form.php:93
+msgid "List the items and quantities (only for a partial withdrawal)"
+msgstr "Indica gli articoli e le quantità (solo per il recesso parziale)"
+
+#: templates/form.php:100
+msgid "Continue"
+msgstr "Continua"
+
+#: templates/form.php:102
+#: templates/review.php:56
+msgid "Confirm withdrawal"
+msgstr "Conferma recesso"
+
+#: templates/review.php:19
+msgid "Check your data. You have not sent anything yet."
+msgstr "Controlla i dati. Non hai ancora inviato nulla."
+
+#: templates/review.php:57
+msgid "Edit"
+msgstr "Modifica"
+
+#: wp-order-withdrawal.php:34
+msgid "WP Order Withdrawal is incomplete: the vendor folder is missing. Install the plugin from a release package."
+msgstr "WP Order Withdrawal è incompleto: manca la cartella vendor. Installa il plugin dal pacchetto di una release."

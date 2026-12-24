@@ -1,0 +1,70 @@
+name: CI
+
+# Controlli a ogni pull request e prima di ogni release (vedi release.yml).
+# Lo zip provato qui è lo stesso che viene pubblicato.
+on:
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  version:
+    name: Versione e changelog
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { fetch-depth: 0, persist-credentials: false }
+      - run: bash bin/check-version.sh "origin/${GITHUB_BASE_REF}"
+
+  php:
+    name: PHP ${{ matrix.php }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: { php: [ '8.3', '8.4' ] }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
+        with: { php-version: '${{ matrix.php }}', tools: composer }
+      - run: composer validate --strict --no-check-publish
+      - run: composer install --no-interaction --prefer-dist
+      - run: composer audit
+      - run: composer lint
+      - run: composer analyze
+      - run: composer test
+
+  package:
+    name: Zip
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
+        with: { php-version: '8.3', tools: 'composer, wp-cli' }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 24, cache: npm }
+      - run: bash bin/build.sh
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: zip, path: 'build/*.zip', if-no-files-found: error }
+
+  integration:
+    name: WooCommerce (PHP ${{ matrix.php }})
+    needs: package
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: { php: [ '8.3', '8.4' ] }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: zip, path: build }
+      - name: Test sullo zip, con archivio ordini nuovo e classico
+        env: { PHP_VERSION: '${{ matrix.php }}' }
+        run: |
+          unzip -q build/*.zip -d build/unzipped
+          export PLUGIN_DIR="$PWD/build/unzipped/wp-order-withdrawal"
+          bash tests/integration/up.sh
+          bash tests/integration/run.sh
