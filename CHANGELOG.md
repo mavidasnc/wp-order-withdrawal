@@ -3,6 +3,11 @@
 Tutte le modifiche rilevanti del plugin. Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), versioni [SemVer](https://semver.org/lang/it/).
 Le note di ogni versione diventano il testo della release su GitHub e di "Visualizza i dettagli" in WordPress.
 
+## [0.1.5] - 2026-12-24
+
+### Changed
+- Manuale PDF aggiornato: schermate dell'ultima versione, ora con il fuso orario e pagina dedicata al telefono.
+
 ## [0.1.4] - 2026-12-24
 
 ### Changed
