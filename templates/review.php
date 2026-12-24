@@ -14,6 +14,8 @@
 defined( 'ABSPATH' ) || exit;
 
 $mvow_account = 'account' === $context;
+// Classe che dà ai pulsanti lo stile dei temi a blocchi; vuota negli altri.
+$mvow_button = (string) wc_wp_theme_get_element_class_name( 'button' );
 ?>
 <form method="post" class="mvow-review">
 	<h2><?php esc_html_e( 'Check your data. You have not sent anything yet.', 'wp-order-withdrawal' ); ?></h2>
@@ -53,7 +55,7 @@ $mvow_account = 'account' === $context;
 	<?php endif; ?>
 
 	<p class="mvow-actions">
-		<button type="submit" class="button" name="mvow_step" value="confirm"><?php esc_html_e( 'Confirm withdrawal', 'wp-order-withdrawal' ); ?></button>
-		<button type="submit" class="button mvow-edit" name="mvow_step" value="edit"><?php esc_html_e( 'Edit', 'wp-order-withdrawal' ); ?></button>
+		<button type="submit" class="button <?php echo esc_attr( $mvow_button ); ?>" name="mvow_step" value="confirm"><?php esc_html_e( 'Confirm withdrawal', 'wp-order-withdrawal' ); ?></button>
+		<button type="submit" class="button mvow-edit <?php echo esc_attr( $mvow_button ); ?>" name="mvow_step" value="edit"><?php esc_html_e( 'Edit', 'wp-order-withdrawal' ); ?></button>
 	</p>
 </form>

@@ -3,6 +3,11 @@
 Tutte le modifiche rilevanti del plugin. Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), versioni [SemVer](https://semver.org/lang/it/).
 Le note di ogni versione diventano il testo della release su GitHub e di "Visualizza i dettagli" in WordPress.
 
+## [0.1.3] - 2026-12-24
+
+### Fixed
+- I pulsanti del form prendono lo stile anche nei temi a blocchi, come Twenty Twenty-Five.
+
 ## [0.1.2] - 2026-12-24
 
 ### Fixed

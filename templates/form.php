@@ -17,7 +17,9 @@
 defined( 'ABSPATH' ) || exit;
 
 $mvow_account = 'account' === $context;
-$mvow_fields  = array(
+// Classe che dà ai pulsanti lo stile dei temi a blocchi; vuota negli altri.
+$mvow_button = (string) wc_wp_theme_get_element_class_name( 'button' );
+$mvow_fields = array(
 	'first_name' => array( __( 'First name', 'wp-order-withdrawal' ), 'text', 'given-name' ),
 	'last_name'  => array( __( 'Last name', 'wp-order-withdrawal' ), 'text', 'family-name' ),
 	'email'      => array( __( 'Email', 'wp-order-withdrawal' ), 'email', 'email' ),
@@ -97,9 +99,9 @@ if ( ! $mvow_account ) {
 
 	<p class="mvow-actions">
 		<?php if ( $two_steps ) : ?>
-			<button type="submit" class="button" name="mvow_step" value="review"><?php esc_html_e( 'Continue', 'wp-order-withdrawal' ); ?></button>
+			<button type="submit" class="button <?php echo esc_attr( $mvow_button ); ?>" name="mvow_step" value="review"><?php esc_html_e( 'Continue', 'wp-order-withdrawal' ); ?></button>
 		<?php else : ?>
-			<button type="submit" class="button" name="mvow_step" value="confirm"><?php esc_html_e( 'Confirm withdrawal', 'wp-order-withdrawal' ); ?></button>
+			<button type="submit" class="button <?php echo esc_attr( $mvow_button ); ?>" name="mvow_step" value="confirm"><?php esc_html_e( 'Confirm withdrawal', 'wp-order-withdrawal' ); ?></button>
 		<?php endif; ?>
 	</p>
 </form>
