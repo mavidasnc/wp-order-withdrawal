@@ -302,7 +302,7 @@ update_option( 'mvow_accept_late', 'yes' );
 $shipped = order( $anna, array( $helmet => 1 ), 'on-hold', 40 );
 check( ! Orders::is_late( $shipped ) && Orders::is_open( $shipped ), 'senza data di completamento il termine non parte' );
 check( ! Orders::is_open( order( $anna, array( $helmet => 1 ), 'on-hold', 400 ) ), 'pulsante assente dopo 12 mesi' );
-foreach ( array( 'cancelled', 'failed', 'refunded' ) as $status ) {
+foreach ( array( 'pending', 'cancelled', 'failed', 'refunded' ) as $status ) {
 	check( ! Orders::is_open( order( $anna, array( $helmet => 1 ), $status ) ), "ordine $status non recedibile" );
 }
 

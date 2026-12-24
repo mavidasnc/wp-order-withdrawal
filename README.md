@@ -2,6 +2,8 @@
 
 Plugin WooCommerce per il recesso online dagli ordini, completo o parziale, per clienti registrati e ospiti (art. 54-bis del Codice del consumo). Autore: Mavida.
 
+Il manuale illustrato per il negozio è in [docs/manuale.pdf](docs/manuale.pdf) e si apre anche dal pannello, in **WooCommerce > Recessi**.
+
 ## Requisiti
 
 | | Minimo |
@@ -56,6 +58,7 @@ bash tests/integration/run.sh         # prove con WooCommerce vero, con entrambi
 
 - **Versioni.** Il numero sta solo nell'header di `wp-order-withdrawal.php`. Ogni pull request che tocca il plugin deve alzarlo e aggiungere la sua sezione al `CHANGELOG.md`, altrimenti il controllo la ferma. All'unione su `main` la GitHub Action prova, costruisce lo zip e pubblica la release. Nessun tag a mano.
 - **Traduzioni.** Stringhe sorgente in inglese. Dopo una modifica rigenera il `.pot` con `wp i18n make-pot` e completa `languages/wp-order-withdrawal-it_IT.po`; il `.mo` lo crea la build.
+- **Manuale.** Testi in `docs/manuale/contenuto.html`, schermate in `docs/manuale/img/` prese dal sito di prova con dati finti. Il PDF va rigenerato quando cambiano le schermate.
 - **Template.** Si sovrascrivono dal tema in `wp-order-withdrawal/` (`form.php`, `review.php`, `done.php`) e, per le email, in `woocommerce/emails/`.
 - **Hook.** `mvow_request_created` e `mvow_request_status_changed`, con l'oggetto `Mavida\OrderWithdrawal\Request`.
 - Regole di sicurezza e contratto tra le classi: [CLAUDE.md](CLAUDE.md).

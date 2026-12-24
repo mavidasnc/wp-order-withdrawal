@@ -20,9 +20,9 @@ defined( 'ABSPATH' ) || exit;
 final class Orders {
 
 	/**
-	 * Stati in cui l'ordine non è recedibile.
+	 * Stati in cui l'ordine non è recedibile. Un ordine in attesa di pagamento si annulla, non si recede.
 	 */
-	private const CLOSED_STATUSES = array( 'cancelled', 'refunded', 'failed', 'checkout-draft', 'trash' );
+	private const CLOSED_STATUSES = array( 'pending', 'cancelled', 'refunded', 'failed', 'checkout-draft', 'trash' );
 
 	/**
 	 * Ordine del cliente connesso: è l'unico punto che decide i permessi.

@@ -35,7 +35,7 @@ Opzioni: `woocommerce_mvow_withdrawal_page_id` (si legge con `wc_get_page_id( 'm
 - `get_for_customer( int $order_id ): ?WC_Order`: utente connesso + tipo `shop_order` + `current_user_can( 'view_order', $id )`.
 - `find_for_guest( string $number, string $email ): ?WC_Order`: numero (senza `#` e spazi) ED email di fatturazione, senza distinzione di maiuscole; prima per ID, poi tra gli ultimi 50 ordini di quella email confrontando `get_order_number()`.
 - `items_left( WC_Order $order ): array<int, array{name:string, ordered:int, refunded:int, left:int}>`: solo righe con `left > 0`. Contano le richieste `account` non rifiutate.
-- `is_late( WC_Order $order ): bool`; `is_open( WC_Order $order ): bool`: stato non tra `cancelled`, `refunded`, `failed`, `checkout-draft`, `trash`; pulsante non scaduto; tardivi accettati o non in ritardo; almeno un articolo residuo.
+- `is_late( WC_Order $order ): bool`; `is_open( WC_Order $order ): bool`: stato non tra `pending`, `cancelled`, `refunded`, `failed`, `checkout-draft`, `trash`; pulsante non scaduto; tardivi accettati o non in ritardo; almeno un articolo residuo.
 
 ### `Request` (tipo di post privato `mvow_withdrawal`, `show_ui` false)
 - Stati: `Request::RECEIVED` = `mvow-received`, `CONFIRMED` = `mvow-confirmed`, `REJECTED` = `mvow-rejected`. `Request::statuses(): array<string,string>` con etichette.
