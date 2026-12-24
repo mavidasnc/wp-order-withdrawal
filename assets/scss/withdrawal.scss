@@ -54,27 +54,31 @@ $border: 1px solid var(--theme-border-color, #d9dce1);
 		list-style: none;
 	}
 
+	// Nome, quantità e massimo sempre sulla stessa riga: va a capo solo il nome.
 	li {
 		display: flex;
-		flex-wrap: wrap;
 		align-items: center;
-		gap: .25em .75em;
+		gap: .75em;
 		padding: .5em 0;
 		border-bottom: $border;
 	}
 
 	.mvow-item-name {
-		flex: 1 1 16em;
+		flex: 1;
+		min-width: 0;
+		overflow-wrap: anywhere;
 	}
 
 	input[type="number"] {
+		flex: none;
 		width: 5.5em;
 		min-height: 44px;
 	}
 }
 
 .mvow-max {
-	min-width: 6.5em;
+	flex: none;
+	min-width: 6em;
 	font-size: .875em;
 }
 
@@ -121,6 +125,23 @@ $border: 1px solid var(--theme-border-color, #d9dce1);
 }
 
 @media (max-width: 480px) {
+	.mvow-items {
+		li {
+			gap: .5em;
+		}
+
+		input[type="number"] {
+			width: 3.75em;
+			padding-inline: .5em;
+			text-align: center;
+		}
+	}
+
+	.mvow-max {
+		min-width: 0;
+		font-size: .8em;
+	}
+
 	.mvow-summary {
 		grid-template-columns: 1fr;
 		gap: .15em;
