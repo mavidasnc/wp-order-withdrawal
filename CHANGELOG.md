@@ -3,6 +3,11 @@
 Tutte le modifiche rilevanti del plugin. Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), versioni [SemVer](https://semver.org/lang/it/).
 Le note di ogni versione diventano il testo della release su GitHub e di "Visualizza i dettagli" in WordPress.
 
+## [0.1.2] - 2026-12-24
+
+### Fixed
+- Data e ora di ricevute, esito e pannello indicano sempre il fuso orario: con il sito impostato su UTC l'ora poteva sembrare sbagliata.
+
 ## [0.1.1] - 2026-12-24
 
 ### Added

@@ -132,7 +132,7 @@ abstract class AbstractEmail extends WC_Email {
 				),
 			),
 			'note'         => '',
-			'date'         => wp_date( get_option( 'date_format' ) . ' ' . get_option( 'time_format' ) ),
+			'date'         => wp_date( get_option( 'date_format' ) . ' ' . get_option( 'time_format' ) . ' T' ),
 			'reason'       => __( 'Sample reason.', 'wp-order-withdrawal' ),
 			'is_late'      => false,
 			'needs_review' => false,

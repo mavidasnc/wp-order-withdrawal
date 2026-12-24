@@ -397,13 +397,13 @@ final class Request {
 	}
 
 	/**
-	 * Data e ora di invio nel fuso e nei formati del sito.
+	 * Data e ora di invio nei formati del sito, con il fuso: la ricevuta è una prova e l'ora non deve essere ambigua.
 	 *
 	 * @return string
 	 */
 	public function date(): string {
 		$time = (int) strtotime( $this->post->post_date_gmt . ' UTC' );
-		return (string) wp_date( get_option( 'date_format' ) . ' ' . get_option( 'time_format' ), $time );
+		return (string) wp_date( get_option( 'date_format' ) . ' ' . get_option( 'time_format' ) . ' T', $time );
 	}
 
 	/**
