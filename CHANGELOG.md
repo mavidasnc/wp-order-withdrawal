@@ -3,6 +3,17 @@
 Tutte le modifiche rilevanti del plugin. Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), versioni [SemVer](https://semver.org/lang/it/).
 Le note di ogni versione diventano il testo della release su GitHub e di "Visualizza i dettagli" in WordPress.
 
+## [0.1.1] - 2026-12-24
+
+### Added
+- Manuale PDF per il negozio, con link dalla pagina Recessi e dalla schermata Plugin.
+
+### Changed
+- Gli ordini in attesa di pagamento non hanno più il pulsante di recesso: si possono annullare.
+
+### Fixed
+- Spazio tra i campi del form con i temi che lo azzerano.
+
 ## [0.1.0] - 2026-12-24
 
 Prima versione di prova, per siti di staging.

@@ -11,6 +11,11 @@ $border: 1px solid var(--theme-border-color, #d9dce1);
 		margin-bottom: 1em;
 		font-size: 1.35em;
 	}
+
+	// Alcuni temi azzerano lo spazio tra i campi.
+	.form-row {
+		margin-bottom: 1.25em;
+	}
 }
 
 .mvow-choice,

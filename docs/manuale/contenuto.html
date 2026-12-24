@@ -1,0 +1,122 @@
+<div class="cover">
+  <div class="cover-top">
+    <div class="kicker">Manuale per il negozio</div>
+    <h1>Gestire i recessi online</h1>
+    <p class="sub">Come i vostri clienti inviano una dichiarazione di recesso e come la gestite voi dal pannello.</p>
+  </div>
+  <div class="cover-meta">
+    <div><span>Plugin</span><b>WP Order Withdrawal</b></div>
+    <div><span>Da</span><b>Mavida s.n.c.</b></div>
+    <div><span>Versione</span><b>{{VERSIONE}}</b></div>
+  </div>
+</div>
+
+<section>
+  <h2><span class="n">01</span>Che cosa fa</h2>
+  <p>Il cliente può recedere da un ordine direttamente dal sito: da tutto l'ordine o solo da alcuni articoli. Voi ricevete un'email e trovate la dichiarazione nel pannello.</p>
+  <div class="flow">
+    <div><b>1. Il cliente compila</b><small>Dal suo account, oppure dalla pagina pubblica se ha comprato senza registrarsi.</small></div>
+    <div><b>2. Conferma e riceve</b><small>Vede un riepilogo, preme "Conferma recesso" e gli arriva la ricevuta con data e ora.</small></div>
+    <div><b>3. Voi gestite</b><small>Controllate la richiesta, la confermate o la rifiutate, e fate il rimborso dall'ordine.</small></div>
+  </div>
+  <div class="callout note">
+    <span class="t">Quando vale il recesso</span>
+    <p>La dichiarazione conta dal momento in cui il cliente la invia, non da quando la confermate. "Conferma" serve a dirgli che l'avete presa in carico.</p>
+  </div>
+  <p>Il plugin non dà consigli legali: testi, condizioni di vendita ed eventuali esclusioni vanno verificati con il vostro consulente.</p>
+</section>
+
+<section class="break">
+  <h2><span class="n">02</span>Che cosa vede il cliente</h2>
+  <h3>Dal suo account</h3>
+  <p>In "Ordini" ogni ordine recedibile ha il pulsante <strong>Recedere dal contratto qui</strong>. Lo stesso pulsante c'è nel dettaglio dell'ordine.</p>
+  <figure><div class="shot"><div class="bar"><i></i><i></i><i></i><em>Il mio account / Ordini</em></div>
+    <div class="crop" style="--top:180; --h:580"><img src="img/01-ordini.png" alt=""></div></div>
+    <figcaption>Gli ordini annullati, rimborsati o non ancora pagati non hanno il pulsante.</figcaption></figure>
+  <p>Nel modulo i dati sono già compilati. Con "Solo alcuni articoli" il cliente sceglie che cosa rendere e quanti pezzi.</p>
+  <figure><div class="shot"><div class="bar"><i></i><i></i><i></i><em>Il mio account / Recesso</em></div>
+    <div class="crop" style="--top:240; --h:830"><img src="img/03-form-parziale.png" alt=""></div></div></figure>
+</section>
+
+<section class="break">
+  <p>Prima dell'invio c'è un riepilogo. Finché non preme <strong>Conferma recesso</strong> non viene inviato nulla.</p>
+  <div class="pair">
+    <figure><div class="shot"><div class="crop" style="--top:250; --h:560; --left:340; --w:820"><img src="img/04-riepilogo.png" alt=""></div></div><figcaption><b>Riepilogo.</b> Può ancora modificare.</figcaption></figure>
+    <figure><div class="shot"><div class="crop" style="--top:250; --h:560; --left:340; --w:820"><img src="img/05-esito.png" alt=""></div></div><figcaption><b>Esito.</b> Con data e ora di invio.</figcaption></figure>
+  </div>
+  <h3>Senza account</h3>
+  <p>Chi ha comprato da ospite usa la pagina pubblica e scrive a mano nome, email e numero dell'ordine. Se il recesso è parziale, elenca gli articoli in un campo di testo.</p>
+  <figure><div class="shot"><div class="bar"><i></i><i></i><i></i><em>Pagina pubblica "Recesso dal contratto"</em></div>
+    <div class="crop" style="--top:170; --h:700; --w:1000"><img src="img/06-ospite.png" alt=""></div></div>
+    <figcaption>Il sito non dice mai se l'ordine esiste: così nessuno può scoprire i dati di altri clienti.</figcaption></figure>
+</section>
+
+<section class="break">
+  <h2><span class="n">03</span>Quando arriva una richiesta</h2>
+  <p>Ricevete un'email con i dati e il link alla richiesta. Nel pannello la trovate in <strong>WooCommerce &gt; Recessi</strong>: il numero accanto alla voce indica quante richieste sono ancora da gestire.</p>
+  <figure><div class="shot"><div class="bar"><i></i><i></i><i></i><em>WooCommerce / Recessi</em></div>
+    <div class="crop" style="--top:32; --h:420; --left:160; --w:1280"><img src="img/08-elenco.png" alt=""></div></div>
+    <figcaption>Potete filtrare per stato e cercare per email o numero d'ordine.</figcaption></figure>
+  <h3>Gli avvisi</h3>
+  <table>
+    <tr><th>Avviso</th><th>Che cosa vuol dire</th><th>Che cosa fare</th></tr>
+    <tr><td><span class="st mid">Fuori termine</span></td><td>È arrivata dopo i giorni impostati.</td><td>Controllate la data di consegna: il termine parte da lì, e il sito non la conosce.</td></tr>
+    <tr><td><span class="st mid">Da verificare</span></td><td>Numero d'ordine ed email scritti dall'ospite non corrispondono a un ordine.</td><td>Cercate l'ordine a mano e scrivete al cliente. Può essere un errore di battitura.</td></tr>
+    <tr><td><span class="st ko">Ricevuta non inviata</span></td><td>L'email al cliente non è partita.</td><td>Aprite la richiesta e premete "Reinvia ricevuta".</td></tr>
+  </table>
+</section>
+
+<section class="break">
+  <h2><span class="n">04</span>Confermare o rifiutare</h2>
+  <p>Aprite la richiesta dalla data. Trovate tutti i dati e il collegamento all'ordine.</p>
+  <figure><div class="shot"><div class="bar"><i></i><i></i><i></i><em>WooCommerce / Recessi / dettaglio</em></div>
+    <div class="crop" style="--top:32; --h:700; --left:160; --w:1280"><img src="img/09-dettaglio.png" alt=""></div></div></figure>
+  <ul>
+    <li><strong>Conferma:</strong> il cliente riceve un'email che lo avvisa che avete verificato la dichiarazione.</li>
+    <li><strong>Rifiuta:</strong> scrivete il motivo, che viene inviato al cliente. Gli articoli tornano recedibili.</li>
+  </ul>
+  <p>La scelta si fa una volta sola. Le richieste collegate a un ordine non si possono eliminare, perché sono una prova.</p>
+  <h3>Dalla pagina dell'ordine</h3>
+  <p>Il riquadro "Recessi", nella colonna di destra, mostra le richieste di quell'ordine.</p>
+  <figure style="width:95mm"><div class="shot"><div class="crop" style="--top:660; --h:200; --left:1120; --w:320"><img src="img/11-ordine.png" alt=""></div></div></figure>
+</section>
+
+<section class="break">
+  <h2><span class="n">05</span>Fare il rimborso</h2>
+  <p>Il plugin non rimborsa in automatico. Aprite l'ordine, premete <strong>Rimborso</strong> e indicate gli articoli e le quantità della richiesta. Gli articoli già resi e quelli rimborsati non si contano due volte.</p>
+  <h2><span class="n">06</span>Le email</h2>
+  <div class="pair">
+    <figure><div class="shot"><img src="img/12-email-ricevuta.png" alt="" style="width:100%;display:block"></div><figcaption><b>Al cliente.</b> La ricevuta parte sempre e non si può spegnere.</figcaption></figure>
+    <figure><div class="shot"><img src="img/13-email-negozio.png" alt="" style="width:100%;display:block"></div><figcaption><b>A voi.</b> Con il collegamento alla richiesta.</figcaption></figure>
+  </div>
+  <p>Oggetto, testo aggiuntivo e destinatario si cambiano in <strong>WooCommerce &gt; Impostazioni &gt; Email</strong>.</p>
+</section>
+
+<section class="break">
+  <h2><span class="n">07</span>Impostazioni</h2>
+  <p>Si trovano in <strong>WooCommerce &gt; Impostazioni &gt; Avanzate &gt; Recessi</strong>.</p>
+  <figure><div class="shot"><div class="bar"><i></i><i></i><i></i><em>Impostazioni / Avanzate / Recessi</em></div>
+    <div class="crop" style="--top:32; --h:730; --left:160; --w:1280"><img src="img/10-impostazioni.png" alt=""></div></div></figure>
+  <table>
+    <tr><th>Opzione</th><th>A che cosa serve</th></tr>
+    <tr><td><b>Pagina per gli ospiti</b></td><td>La pagina pubblica con il modulo. Deve essere pubblicata e raggiungibile dal fondo del sito.</td></tr>
+    <tr><td><b>Doppio passaggio</b></td><td>Il riepilogo prima della conferma. Vi consigliamo di lasciarlo attivo.</td></tr>
+    <tr><td><b>Giorni per il recesso</b></td><td>Si contano da quando l'ordine diventa "Completato". Se lo impostate alla spedizione, aggiungete i giorni di consegna.</td></tr>
+    <tr><td><b>Richieste tardive</b></td><td>Se attivo, le richieste fuori termine arrivano lo stesso con un avviso.</td></tr>
+    <tr><td><b>Stato dell'ordine</b></td><td>Se volete, l'ordine cambia stato da solo quando arriva una richiesta dall'account.</td></tr>
+  </table>
+</section>
+
+<section class="break">
+  <h2><span class="n">08</span>Domande frequenti</h2>
+  <h3>Il cliente non vede il pulsante</h3>
+  <p>L'ordine può essere annullato, non ancora pagato o già rimborsato, tutti gli articoli possono essere già stati resi, oppure è passato più di un anno. In ogni caso può usare la pagina pubblica.</p>
+  <h3>Un cliente può inviare più richieste per lo stesso ordine?</h3>
+  <p>Sì, finché restano articoli. Se preme due volte lo stesso pulsante, arriva una sola richiesta.</p>
+  <h3>La merce rientra in magazzino da sola?</h3>
+  <p>No. Le scorte si aggiornano quando fate il rimborso dall'ordine, se scegliete di rimettere a magazzino gli articoli.</p>
+  <h3>Un cliente chiede di cancellare i suoi dati</h3>
+  <p>Usate <strong>Strumenti &gt; Cancella dati personali</strong> di WordPress. Le richieste seguono la stessa regola che avete scelto per gli ordini.</p>
+  <h3>Che cosa succede se togliamo il plugin?</h3>
+  <p>Le impostazioni vengono rimosse, le richieste restano salvate. Reinstallandolo le ritrovate.</p>
+</section>
