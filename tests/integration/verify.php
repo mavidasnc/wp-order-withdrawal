@@ -248,6 +248,7 @@ check( 10 === count( array_filter( $done, static fn( $html ) => str_contains( $h
 check( "Ann'à \\ \"B\" (gallery)" === $request->first_name(), 'accenti, barre e shortcode: ' . $request->first_name() );
 check( 'partial' === $request->type() && 1 === $request->items()[0]['qty'] && 1 === count( $request->items() ), 'recesso parziale di un pezzo' );
 $receipt = to( $sent, 'anna@example.com' )[0]['message'] ?? '';
+check( 1 === preg_match( '/ CES?T$/', $request->date() ), 'ora con il fuso: ' . $request->date() );
 check( str_contains( text( $receipt ), $request->date() ) && str_contains( text( $receipt ), 'Casco "Città"' ), 'ricevuta con data, ora e articoli' );
 $raw = implode( '', array_column( $sent, 'message' ) );
 check( ! str_contains( $raw, '<script>alert' ) && ! str_contains( $raw, '<img src=x' ), 'email senza codice attivo' );

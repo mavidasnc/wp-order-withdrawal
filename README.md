@@ -25,6 +25,7 @@ Funziona con l'archivio ordini nuovo (HPOS) e con quello classico. Non dipende d
 ### Lista di controllo
 
 - [ ] La pagina per gli ospiti è pubblicata e raggiungibile dal footer.
+- [ ] In **Impostazioni > Generali** il fuso orario è quello del negozio (es. Roma), non UTC: da lì dipende l'ora delle ricevute.
 - [ ] La funzione di recesso nativa di WooCommerce è spenta.
 - [ ] La pagina per gli ospiti è esclusa dalla cache, se il sito ne usa una.
 - [ ] Un recesso di prova da cliente e uno da ospite arrivano, con ricevuta ed email al negozio.
