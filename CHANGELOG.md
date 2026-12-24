@@ -3,6 +3,11 @@
 Tutte le modifiche rilevanti del plugin. Formato basato su [Keep a Changelog](https://keepachangelog.com/it/1.1.0/), versioni [SemVer](https://semver.org/lang/it/).
 Le note di ogni versione diventano il testo della release su GitHub e di "Visualizza i dettagli" in WordPress.
 
+## [0.1.4] - 2026-12-24
+
+### Changed
+- Recesso parziale da telefono: articolo, quantità e massimo stanno sulla stessa riga.
+
 ## [0.1.3] - 2026-12-24
 
 ### Fixed
